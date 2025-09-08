@@ -17,6 +17,10 @@ app.get("/",(req,res)=>{
 
 });
 
+app.post("/", (req, res) => {
+  res.send(`Testing, Post Route`);
+});
+
 
 
 
